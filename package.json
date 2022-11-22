@@ -24,6 +24,7 @@
     "pug": "2.0.0-beta11",
     "undici": "^5.10.0",
     "uuid": "^9.0.0",
+    "vue-google-login": "^2.0.5",
     "xmldom": "^0.6.0",
     "xpath": "^0.0.32"
   },
